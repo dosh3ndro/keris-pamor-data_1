@@ -1,0 +1,12 @@
+Model_Configuration;Fold_0_Acc;Fold_1_Acc;Fold_2_Acc;Fold_3_Acc;Fold_4_Acc;Mean_Acc;SD_Acc;;;;
+GLCM-MLP;(Grayscale);67.5;70.0;71.25;73.75;76.25;71.75;3.38;;;
+GLCM-MLP;(Canny;Edge);86.25;88.75;88.75;90.0;92.5;89.25;2.27;;
+CNN-LeNet;(Grayscale);85.0;87.5;88.75;88.75;91.25;88.25;2.27;;;
+CNN-LeNet;(Canny;Edge);83.75;86.25;86.25;87.5;90.0;86.75;2.27;;
+MobileNetV3-Small;(Grayscale);92.5;95.0;95.0;96.25;96.25;95.0;1.53;;;
+MobileNetV3-Small;(Canny;Edge);90.0;91.25;92.5;92.5;95.0;92.25;1.85;;
+ResNet-18;(Grayscale);95.0;96.25;96.25;97.5;97.5;96.5;1.05;;;
+ResNet-18;(Canny;Edge);91.25;92.5;93.75;95.0;96.25;93.75;1.98;;
+ResNet-18;(Grayscale;Cluster-Grouped;5-Fold);93.83;95.0;96.34;95.18;97.22;95.51;1.3;
+MobileNetV3-Small;(Grayscale;Cluster-Grouped;5-Fold);92.59;93.75;95.12;93.98;95.83;94.25;1.26;
+GLCM-MLP;(Canny;Edge;Cluster-Grouped;5-Fold);85.19;87.5;89.02;87.95;90.28;87.99;1.9
